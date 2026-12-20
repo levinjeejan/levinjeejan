@@ -1,6 +1,6 @@
 # Hi, I'm Levin Jeejan
 
-Robotics engineer and developer building AI, ROS 2, robotics, and machine-learning projects.
+Public profile for robotics engineer Levin Jeejan, featuring selected work across ROS 2, autonomous robots, AI, machine learning, and embedded systems.
 
 ## Focus
 
