@@ -1,23 +1,34 @@
 # Hi, I'm Levin Jeejan
 
-Robotics engineer and developer building AI, ROS 2, robotics, and machine-learning projects.
+I am a self-taught robotics software engineer based in Bengaluru, India. I build machines that can see, decide, and move, from ROS 2 mobile robots to computer-vision tools and custom embedded systems.
 
-## Focus
+My portfolio: [levinjeejan.com](https://www.levinjeejan.com)
 
-- Robotics and autonomous systems
-- ROS 2 development
-- Artificial intelligence and machine learning
-- Embedded hardware and system integration
+## What I work with
 
-## Featured Projects
+- ROS 2, Nav2, SLAM, TF2, and Gazebo
+- Python, OpenCV, YOLOv8, and sensor fusion
+- Raspberry Pi, Linux, Arduino, ESP32, and electronics
+- SolidWorks, CAD, 3D printing, and mechanical prototyping
+- React, TypeScript, Vite, Three.js, and Git
 
-- [J.A.R.V.I.S.](https://github.com/levinjeejan/opencode-jarvis) - Local, real-time voice assistant for opencode
-- [Obstacle Avoidance Bot](https://github.com/levinjeejan/obstacle_avoidance_bot) - ROS 2 obstacle detection and avoidance
-- [Wheeled Robot](https://github.com/levinjeejan/Wheeled_Robot_Pro_02) - Sensor-equipped ROS 2 mobile robot platform
-- [AI Assistant](https://github.com/levinjeejan/ai-asistent-Jarves) - Voice-enabled desktop assistant
-- [Business Identity Page](https://github.com/levinjeejan/business-identity-page) - Personal and business identity web page
-- [ML Bootcamp](https://github.com/levinjeejan/ML-Bootcamp-by-GDSC-TIST) - Google Colab machine-learning notebooks
+## Selected builds
 
-## Profile
+- [Autonomous Surveillance UGV](https://github.com/levinjeejan) — 4WD night-observation and patrol robot
+- [ISRO Lunar Rover](https://www.levinjeejan.com/projects/isro-lunar-rover) — 6-wheel rocker-bogie rover for the URSC 2024 Rover Challenge
+- [SCVNGR Quadruped](https://www.levinjeejan.com/projects/scvngr-quadruped) — Wheeled rescue-platform research
+- [6-DOF Robotic Arm](https://www.levinjeejan.com/projects/robotic-arm-6dof) — SolidWorks conveyor-cell arm concept
+- [J.A.R.V.I.S.](https://github.com/levinjeejan/opencode-jarvis) — Local, real-time voice assistant
 
-- GitHub: https://github.com/levinjeejan
+## How I approach a build
+
+I start with the problem, make the smallest working prototype, and test the assumptions that matter. After that, I add instrumentation, measure failures, and rebuild the weak parts. The goal is not only a polished demo; it is a system another engineer can understand and improve.
+
+## Connect
+
+- [Portfolio](https://www.levinjeejan.com)
+- [LinkedIn](https://www.linkedin.com/in/levinjeejan)
+- [Instagram](https://www.instagram.com/levinjeejan)
+- [Email](mailto:levinjeejan@gmail.com)
+
+<sub>AI content detection tools are not consistently reliable. See <a href="https://en.wikipedia.org/wiki/Artificial_intelligence_content_detection">Artificial intelligence content detection</a> for the limitations documented by Wikipedia.</sub>
